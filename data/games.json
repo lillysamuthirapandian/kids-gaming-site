@@ -1,0 +1,40 @@
+{
+  "title": "HERE AND NOW AI Gaming Hub",
+  "tagline": "Fun games for curious minds powered by AI!",
+  "countdown": "5 days until AI Gaming Championship",
+  "countdownTarget": "2025-09-06T12:00:00Z",
+  "games": [
+    {
+      "id": "math-dash",
+      "name": "Math Dash",
+      "description": "Race against time to solve math puzzles with AI hints!",
+      "thumb": "🧮",
+      "difficulty": "Easy",
+      "url": "#math-dash"
+    },
+    {
+      "id": "word-wizard",
+      "name": "Word Wizard",
+      "description": "Find hidden words and boost your vocabulary with AI assistance!",
+      "thumb": "📚",
+      "difficulty": "Medium",
+      "url": "#word-wizard"
+    },
+    {
+      "id": "code-quest",
+      "name": "Code Quest",
+      "description": "Learn programming basics through interactive AI-guided adventures!",
+      "thumb": "💻",
+      "difficulty": "Hard",
+      "url": "#code-quest"
+    },
+    {
+      "id": "ai-artist",
+      "name": "AI Artist",
+      "description": "Create amazing digital art with AI-powered tools and creativity!",
+      "thumb": "🎨",
+      "difficulty": "Medium",
+      "url": "#ai-artist"
+    }
+  ]
+}
